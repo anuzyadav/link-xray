@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Developed by Anuz Yadav, https://www.instagram.com/anuzz_yadu -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Link X-ray: see where a link really goes</title>
+<meta name="description" content="Paste a suspicious link and see where it really goes, without opening it.">
+<meta name="author" content="Anuz Yadav">
+<meta property="og:title" content="Link X-ray: see where a link really goes">
+<meta property="og:image" content="https://anuzyadav.github.io/link-xray/preview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c2b3d'/%3E%3Cpath d='M8 16h16M12 10v12M20 10v12' stroke='%23bfe9f5' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Link X-ray</h1>
+  <p>Paste a link to see where it really goes. It is never opened, and it never leaves this page.</p>
+</header>
+<main>
+  <form id="form">
+    <label for="link">Link</label>
+    <input id="link" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://">
+    <p id="tries">Try one:</p>
+  </form>
+  <section id="film" aria-live="polite">
+    <p id="lead"></p>
+    <p id="site"></p>
+    <p id="bones"></p>
+  </section>
+  <ul id="findings"></ul>
+</main>
+<footer>
+  <p>This checks how a link is written. It cannot tell you that a site is honest, so when in doubt, type the address yourself.</p>
+  <p>Developed by <a href="https://www.instagram.com/anuzz_yadu/" rel="noopener">Anuz Yadav</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

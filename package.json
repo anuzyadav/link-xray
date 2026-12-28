@@ -1,0 +1,9 @@
+{
+  "name": "link-xray",
+  "version": "1.0.0",
+  "description": "See where a link really goes",
+  "author": "Anuz Yadav (https://www.instagram.com/anuzz_yadu)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --test test.mjs", "start": "python3 -m http.server 8000" }
+}
